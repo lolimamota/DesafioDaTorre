@@ -7,6 +7,22 @@
     list-style: none;
     text-decoration: none;
 }
+.container_header{
+    background-image: url(./assets/bg2.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 80vh;
+    padding: 1rem;
+    border: solid blue;
+}
+
+.divisor{
+    background-color: red;
+    border-radius: 1rem;
+    height: .5rem;
+}
+
 .container_cartas{
     border: solid red;
     display: flex;
