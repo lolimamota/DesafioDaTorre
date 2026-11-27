@@ -23,7 +23,7 @@
             <hr>
         </h1>
         <article>
-            <em>Slay the Spire</em> nasceu como um jogo digital de contrução de baralho (<em>dek-building roguelike</em>) e também ganhou uma versão de jogo de tabuleiro. Inspirado nessa versão, nasce o <em>Desafio da Torre</em>, como proposta de atividade do professor Edgar Aguiar Lacerda.
+            <em>Slay the Spire</em> nasceu como um jogo digital de construção de baralho (<em>deck-building roguelike</em>) e também ganhou uma versão de jogo de tabuleiro. Inspirado nessa versão, nasce o <em>Desafio da Torre</em>, como proposta de atividade do professor Edgar Aguiar Lacerda.
         </article>
     </header>
     <main>
@@ -39,35 +39,37 @@
             <h2>
                 ESCOLHA SEU PERSONAGEM
             </h2>
-            <div>
-                <h3>
+            <button type="button" class="carta_ironclad" data-personagem="ironclad" aria-pressed="false">
+                <img src="" alt="Personagem Ironclad">
+                <span class="nome_personagem">
                     Ironclad
-                </h3>
-            </div>
-            <div>
-                <h3>
+                </span>
+            </button>
+            <button type="button" class="carta_silent" data-personagem="silent" aria-pressed="false">
+                <img src="" alt="Personagem Silent">
+                <span class="nome_personagem">
                     Silent
-                </h3>
-            </div>
+                </span>
+            </button>
         </section>
         <section>
             <h2>
                 IDENTIFIQUE-SE, AVENTUREIRO
             </h2>
-            <form action="submit">
-                <label for="name">
-                    <input id="name" type="text" placeholder="Digite seu nome...">
-                </label>
-                <button>
-                    Entrar na torre
-                </button>
-                <button>
-                    Novo desafio
-                </button>
-            </form>
+            <label for="nome_jogador">
+                Aventureiro:
+            </label>
+            <input id="nome_jogador" type="text" placeholder="Digite seu nome...">
+            <button type="button" id="btn_entrar">
+                Entrar na torre
+            </button>
+            <button type="button" id="btn_desafio">
+                Novo desafio
+            </button>
             <p>
                 Sua aventura começa aqui...
             </p>
+            <p id="mensagem"></p>
         </section>
     </main>
     <script src="./script.js"></script>
