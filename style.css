@@ -1,6 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 
-:root{
+:root {
     /* CORES DO DOCUMENTO */
     --bg-main: #111216;
     --superficies: #1c1d23;
@@ -19,7 +19,7 @@
 
 *,
 *::before,
-*::after{
+*::after {
     box-sizing: border-box;
     padding: 0;
     margin: 0;
@@ -29,11 +29,11 @@
 }
 
 
-body{
+body {
     background-color: var(--bg-main);
 }
 
-.container_header{
+.container_header {
     background-image: linear-gradient(to bottom, transparent 60%, var(--bg-main)100%), url(./assets/bg2.jpg);
     background-size: cover;
     background-position: center;
@@ -44,13 +44,11 @@ body{
     grid-template-columns: 1fr 4fr 4fr;
     grid-template-rows: repeat(2, 1fr);
 
-    @media screen and (min-width: 480px){
-        .container_header{
-            grid-template-columns: 1fr;
-        }
+    @media screen and (min-width: 320px) {
+        grid-template-columns: 1fr;
     }
 
-    .header_h1{
+    .header_h1 {
         padding: 2rem;
         color: var(--destaque);
         font-size: clamp(2.5rem, 3vw, 5rem);
@@ -61,26 +59,24 @@ body{
 
         grid-area: 1/2;
 
-        @media screen and (min-width: 480px){
-        .container_header{
+        @media screen and (min-width: 320px) {
             grid-area: 1/1;
         }
     }
-    }
 
-    .material-symbols-rounded{
+    .material-symbols-rounded {
         color: var(--destaque);
         font-size: clamp(2.5rem, 3vw, 5rem);
         font-weight: 100;
     }
 
-    .header_article{
+    .header_article {
         border-radius: .5rem;
         background-color: var(--txt-2nd-rgba);
         backdrop-filter: blur(1rem) saturate(120%);
         -webkit-backdrop-filter: blur(1rem) saturate(120%);
 
-        p{
+        p {
             padding: 1rem;
             font-family: var(--inter);
             text-shadow: .1rem .1rem .2rem var(--txt-2nd);
@@ -89,15 +85,13 @@ body{
 
         grid-area: 2/2;
 
-        @media screen and (min-width: 480px){
-        .container_header{
+        @media screen and (min-width: 320px) {
             grid-area: 2/1;
         }
     }
-    }
 }
 
-.divisor{
+.divisor {
     background-color: var(--ironclad);
     border-radius: 1rem;
     height: .4rem;
@@ -105,7 +99,7 @@ body{
     margin: 0 5% 0 5%;
 }
 
-.section-1st{
+.section-1st {
     display: flex;
     flex-direction: column;
     justify-content: space-around;
@@ -113,28 +107,28 @@ body{
     padding: 2rem;
     gap: .5rem;
 
-    h2{
+    h2 {
         font-family: var(--cinzel);
     }
 
-    p{
+    p {
         font-family: var(--inter);
     }
 }
 
-.section-2nd{
-    .container_cartas{
-    border: solid red;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: clamp(1rem, 3vw, 2rem);
-    perspective: 60rem;
-    flex-wrap: wrap;
-    padding: 1rem;
-}
+.section-2nd {
+    .container_cartas {
+        border: solid red;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: clamp(1rem, 3vw, 2rem);
+        perspective: 60rem;
+        flex-wrap: wrap;
+        padding: 1rem;
+    }
 }
 
-.section-3rd{
+.section-3rd {
     border: solid blue;
 }
