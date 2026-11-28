@@ -145,6 +145,7 @@ body {
             padding: 0;
             cursor: pointer;
             transition: transform 0.3s ease-in-out 0s;
+            transform-style: preserve-3d;
         }
         
         .imagem_carta{
