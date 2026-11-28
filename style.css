@@ -116,15 +116,19 @@ body {
 }
 
 .section-2nd {
-    padding: 1rem;
+    padding: 2rem;
+
     h2{
         font-family: var(--inter);
+        font-weight: 400;
     }
 }
 
 .container_cartas {
+        padding: 1rem;
         display: flex;
         justify-content: space-evenly;
+        flex-wrap: wrap;
         align-items: center;
         gap: clamp(1rem, 3vw, 2rem);
         perspective: 60rem;
