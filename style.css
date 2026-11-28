@@ -28,7 +28,7 @@ body{
 
 .container_header{
     padding: 1rem;
-    background-image: url(./assets/bg2.jpg);
+    background-image: linear-gradient(to bottom, transparent 60%, var(--bg-main)100%), url(./assets/bg2.jpg);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -77,7 +77,10 @@ body{
 }
 
 .section-1st{
-    border: solid blue;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
 }
 
 .section-2nd{
