@@ -140,13 +140,16 @@ body {
             position: relative;
             overflow: hidden;
             border-radius: 1rem;
+            background: none;
+            border: none;
         }
         
-        .img_carta{
+        .imagem_carta{
             width: 100%;
             height: 100%;
             object-fit: cover;
             position: absolute;
+            inset: .1rem;
         }
 }
 
