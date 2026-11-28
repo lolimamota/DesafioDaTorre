@@ -124,11 +124,10 @@ body {
 
 .container_cartas {
         display: flex;
-        justify-content: space-around;
+        justify-content: space-evenly;
         align-items: center;
         gap: clamp(1rem, 3vw, 2rem);
         perspective: 60rem;
-        border-radius: 1rem;
         
 
         .carta_personagem{
@@ -136,6 +135,7 @@ body {
             height: 75vh;
             position: relative;
             overflow: hidden;
+            border-radius: 1rem;
         }
         
         .img_carta{
