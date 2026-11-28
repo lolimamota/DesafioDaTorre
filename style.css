@@ -123,15 +123,20 @@ body {
 }
 
 .container_cartas {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
         gap: clamp(1rem, 3vw, 2rem);
         perspective: 60rem;
-        position: relative;
-        overflow: hidden;
         border-radius: 1rem;
-        width: 25vw;
-        height: 75vh;
+        
+
+        .carta_personagem{
+            width: 25vw;
+            height: 75vh;
+            position: relative;
+            overflow: hidden;
+        }
         
         .img_carta{
             width: 100%;
