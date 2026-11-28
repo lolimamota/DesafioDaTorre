@@ -15,7 +15,7 @@
     /* CORES DO DOCUMENTO */
     --bg-main: #111216;
     --superficies: #1c1d23;
-    --elementos-secundários: #292a31;
+    --elementos-secundarios: #292a31;
     --txt-main: #e8e1d5;
     --txt-2nd: #aaa39a;
     --txt-2nd-rgba: rgb(170, 163, 154, 0.8);
@@ -33,50 +33,48 @@ body{
 }
 
 .container_header{
-    padding: 1rem;
     background-image: linear-gradient(to bottom, transparent 60%, var(--bg-main)100%), url(./assets/bg2.jpg);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
+
+    display: grid;
+    align-items: center;
+    grid-template-columns: 1fr 4fr 4fr;
+    grid-template-rows: repeat(2, 1fr);
     
     .header_h1{
-        display: flex;
-        width: 55%;
-        flex-wrap: wrap;
-        align-items: center;
-        padding: 1rem;
-        gap: 1rem;
-        text-transform: uppercase;
-        font-size: clamp(4rem, 3vw, 5rem);
+        padding: 2rem;
+        color: var(--destaque);
+        font-size: clamp(2.5rem, 3vw, 5rem);
         font-family: var(--cinzel);
         font-weight: 700;
-        color: var(--destaque);
-        margin-left: 5rem;
+        text-transform: uppercase;
         text-shadow: .5rem .2rem .2rem var(--superficies);
+
+        grid-area: 1/2;
     }
 
     .material-symbols-rounded{
-        font-size: 5rem;
-        font-weight: 100;
         color: var(--destaque);
+        font-size: clamp(2.5rem, 3vw, 5rem);
+        font-weight: 100;
     }
 
     .header_article{
-        width: 60%;
-        margin-left: 5rem;
-        padding: 1rem;
         border-radius: .5rem;
         background-color: var(--txt-2nd-rgba);
-        backdrop-filter: blur(10px) saturate(120%);
-        -webkit-backdrop-filter: blur(10px) saturate(120%);
+        backdrop-filter: blur(1rem) saturate(120%);
+        -webkit-backdrop-filter: blur(1rem) saturate(120%);
 
         p{
-            min-height: auto;
+            padding: 1rem;
+            font-family: var(--inter);
             text-shadow: .1rem .1rem .2rem var(--txt-2nd);
             text-align: justify;
-            font-size: clamp(1rem, 3vw, 2rem);
-            font-family: var(--inter);
         }
+
+        grid-area: 2/2;
     }
 }
 
@@ -95,11 +93,17 @@ body{
     align-items: center;
     padding: 2rem;
     gap: .5rem;
+
+    h2{
+        font-family: var(--cinzel);
+    }
+
+    p{
+        font-family: var(--inter);
+    }
 }
 
 .section-2nd{
-    border: solid green;
-    
     .container_cartas{
     border: solid red;
     display: flex;
