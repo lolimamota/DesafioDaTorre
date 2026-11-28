@@ -116,9 +116,15 @@ body {
 }
 
 .section-2nd {
+    padding: 1rem;
+    h2{
+        font-family: var(--inter);
+    }
+
     .container_cartas {
         border: solid red;
         display: flex;
+        flex-wrap: wrap;
         justify-content: center;
         align-items: center;
         gap: clamp(1rem, 3vw, 2rem);
