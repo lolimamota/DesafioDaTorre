@@ -160,6 +160,7 @@ body {
                 background-color: var(--superficies);
                 border-radius: .6rem;
                 font-size: clamp(1rem, 3vw, 2rem);
+                isolation: isolate;
             }
         }
 
@@ -184,12 +185,20 @@ body {
 }
 
 .nome_personagem::before{
-    width: 100%;
-    height: 100%;
+    width: 4px;
+    height: 4px;
     content: "";
+    overflow: visible;
     position: absolute;
-    top: 0;
+    top: 50%;
     left: 0;
+    z-index: -1;
+    background-color: var(--destaque);
+    border-radius: 50%;
+    box-shadow:
+    8px -5px 0 1px var(--destaque),
+    15px 3px 2px -1px var(--destaque),
+    22px -8px 1px 0 var(--destaque);
 }
 
 .section-3rd {
