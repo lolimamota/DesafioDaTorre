@@ -142,6 +142,8 @@ body {
             border-radius: 1rem;
             background: none;
             border: none;
+            padding: 0;
+            cursor: pointer;
         }
         
         .imagem_carta{
