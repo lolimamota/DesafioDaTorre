@@ -156,9 +156,9 @@ body {
                 left: 0;
                 right: 0;
                 margin-inline: auto;
-                padding: 1rem;
+                padding: .2rem;
                 border: solid var(--destaque);
-                border-radius: 1rem;
+                border-radius: .6rem;
             }
         }
 
