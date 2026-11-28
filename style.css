@@ -35,9 +35,9 @@ body {
 
 .container_header {
     display: grid;
-    align-items: center;
-    grid-template-columns: 1fr 4fr 4fr;
-    grid-template-rows: 1fr;
+    gap: 1vw;
+    grid-template-columns: 1fr 2fr 2fr;
+    grid-template-rows: repeat(3, 1fr);
     background-image: linear-gradient(to bottom, transparent 80%, var(--bg-main)100%), url(./assets/bg2.jpg);
     background-size: cover;
     background-position: center;
@@ -48,13 +48,12 @@ body {
     }
 
     .header_h1 {
-        padding: 2rem;
+        padding: 1rem;
         color: var(--destaque);
         font-size: clamp(2.5rem, 3vw, 5rem);
         font-family: var(--cinzel);
-        font-weight: 700;
-        text-transform: uppercase;
         text-shadow: .5rem .2rem .2rem var(--superficies);
+        text-align: center;
 
         grid-area: 1/2;
 
