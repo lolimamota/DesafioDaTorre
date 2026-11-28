@@ -137,7 +137,6 @@ body {
         .carta_personagem{
             width: 25vw;
             height: 75vh;
-            position: relative;
             background: none;
             border: none;
             padding: 0;
@@ -149,6 +148,8 @@ body {
         .area_imagem{
             overflow: hidden;
             border-radius: 1rem;
+            position: absolute;
+            inset: 0;
         }
         
         .imagem_carta{
