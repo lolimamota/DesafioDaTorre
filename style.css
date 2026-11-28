@@ -144,8 +144,7 @@ body {
             border: none;
             padding: 0;
             cursor: pointer;
-            transform: rotateY(10deg);
-            transition: transform 0.4s ease-in-out 0s;
+            transition: transform 0.3s ease-in-out 0s;
         }
         
         .imagem_carta{
@@ -159,7 +158,6 @@ body {
 
 .carta_personagem:hover{
     transform: rotateY(10deg);
-    transition: transform 0.4s ease-in-out 0s;
 }
 
 .section-3rd {
