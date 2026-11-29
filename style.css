@@ -1,5 +1,22 @@
+/* IMPORT DAS FONTES */
 @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 
+/* ANIMAÇÕES DE TEXTO */
+@keyframes entrada_txt {
+    0% {
+        /* início */
+        opacity: 0;
+        transform: translateY(100px);
+    }
+
+    100% {
+        /* final */
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ALOCAÇÃO DE VARIAVEIS NA MEMORIA GLOBAL */
 :root {
     /* CORES DO DOCUMENTO */
     --bg-main: #111216;
@@ -17,6 +34,7 @@
     --inter: "Inter", sans-serif;
 }
 
+/* RESET GLOBAL */
 *,
 *::before,
 *::after {
@@ -28,47 +46,59 @@
     color: var(--txt-main);
 }
 
-
+/* REGRAS CSS DO DOCUMENTO */
 body {
     background-color: var(--bg-main);
 }
 
 .container_header {
+    /* MEDIDAS DE TELA E ESPAÇAMENTO DE ELEMENTOS */
     width: 100%;
     min-height: 100vh;
     padding: 2rem;
+
+    /* ESTILIZAÇÃO DE ELEMENTOS */
     background-image: linear-gradient(to bottom, transparent 60%, var(--bg-main)100%), url(./assets/bg2.jpg);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
 
     .header_h1 {
+        /* MEDIDAS DE TELA E ESPAÇAMENTO DE ELEMENTOS */
         display: flex;
         align-items: center;
         justify-content: space-around;
         margin-top: 10vh;
+        width: 60%;
+
+        /* ESTILIZAÇÃO DE ELEMENTOS */
         color: var(--destaque);
         text-shadow: .5rem .2rem .2rem var(--elementos-secundarios);
         font-family: var(--cinzel);
         font-size: clamp(2rem, 5vw, 4rem);
-        width: 60%;
-        animation: entrada_h1 1s ease-out;
+        animation: entrada_txt 1s ease-out;
 
+        /* IMPORTS OU INCLUSÕES */
         @media screen and (min-width: 320px) and (max-width: 768px) {
             width: 100%;
         }
     }
 
     .header_article {
-        text-align: justify;
-        padding: 1rem;
-        font-family: var(--inter);
-        font-size: clamp(1rem, 5vw, 2rem);
+        /* MEDIDAS DE TELA E ESPAÇAMENTO DE ELEMENTOS */
         width: 60%;
+        margin-top: 15vh;
+        padding: 1rem;
+
+        /* ESTILIZAÇÃO DE ELEMENTOS */
         background-color: var(--superficies);
         border-radius: 1rem;
-        margin-top: 15vh;
+        text-align: justify;
+        font-family: var(--inter);
+        font-size: clamp(1rem, 5vw, 2rem);
+        animation: entrada_txt 1s ease-out;
 
+        /* IMPORTS OU INCLUSÕES */
         @media screen and (min-width: 320px) and (max-width: 768px) {
             width: 100%;
         }
@@ -76,35 +106,26 @@ body {
 
 
     .material-symbols-rounded {
+        /* ESTILIZAÇÃO DE ELEMENTOS */
         color: var(--destaque);
         font-size: clamp(2rem, 5vw, 4rem);
         font-weight: 100;
     }
 }
 
-@keyframes entrada_h1 {
-            0% {
-                /* início */
-                opacity: 0;
-                transform: translateY(20px);
-            }
-
-            100% {
-                /* final */
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
 .divisor {
-    background-color: var(--ironclad);
-    border-radius: 1rem;
-    height: .4rem;
+    /* MEDIDAS DE TELA E ESPAÇAMENTO DE ELEMENTOS */
     width: 90%;
+    height: .4rem;
     margin: 0 5% 0 5%;
+
+    /* ESTILIZAÇÃO DE ELEMENTOS */
+    border-radius: 1rem;
+    background-color: var(--ironclad);
 }
 
 .section-1st {
+    /* MEDIDAS DE TELA E ESPAÇAMENTO DE ELEMENTOS */
     display: flex;
     flex-direction: column;
     justify-content: space-around;
@@ -114,48 +135,59 @@ body {
     margin-top: 15vh;
 
     h2 {
+        /* ESTILIZAÇÃO DE ELEMENTOS */
         font-family: var(--cinzel);
     }
 
     p {
+        /* ESTILIZAÇÃO DE ELEMENTOS */
         font-family: var(--inter);
     }
 }
 
 .section-2nd {
+    /* MEDIDAS DE TELA E ESPAÇAMENTO DE ELEMENTOS */
     padding: 2rem;
 
     h2 {
+        /* ESTILIZAÇÃO DE ELEMENTOS */
         font-family: var(--inter);
         font-weight: 400;
     }
 }
 
 .container_cartas {
-    padding: 1rem;
+    /* MEDIDAS DE TELA E ESPAÇAMENTO DE ELEMENTOS */
     display: flex;
-    justify-content: space-evenly;
     flex-wrap: wrap;
+    justify-content: space-evenly;
     align-items: center;
+    padding: 1rem;
     gap: clamp(1rem, 5vw, 2rem);
+
+    /* ESTILIZAÇÃO DE ELEMENTOS */ 
     perspective: 60rem;
 
     .carta_personagem {
+        /* MEDIDAS DE TELA E ESPAÇAMENTO DE ELEMENTOS */
         width: 25vw;
         height: 75vh;
+        padding: 0;
+        position: relative;
+
+        /* ESTILIZAÇÃO DE ELEMENTOS */
         background: none;
         border: none;
-        padding: 0;
         cursor: pointer;
-        position: relative;
         transition: transform 0.3s ease-in-out 0s;
         transform-style: preserve-3d;
 
         .nome_personagem {
-            position: absolute;
+            /* MEDIDAS DE TELA E ESPAÇAMENTO DE ELEMENTOS */
             width: fit-content;
             height: auto;
             display: flex;
+            position: absolute;
             align-items: end;
             justify-content: center;
             bottom: 1rem;
@@ -163,6 +195,8 @@ body {
             right: 0;
             margin-inline: auto;
             padding: .2rem;
+
+            /* ESTILIZAÇÃO DE ELEMENTOS */
             background-color: var(--superficies);
             border-radius: .6rem;
             font-size: clamp(1rem, 5vw, 2rem);
@@ -171,22 +205,29 @@ body {
     }
 
     .area_imagem {
+        /* MEDIDAS DE TELA E ESPAÇAMENTO DE ELEMENTOS */
+        position: absolute;
+
+        /* ESTILIZAÇÃO DE ELEMENTOS */
         overflow: hidden;
         border-radius: 1rem;
-        position: absolute;
         inset: 0;
     }
 
     .imagem_carta {
+        /* MEDIDAS DE TELA E ESPAÇAMENTO DE ELEMENTOS */
         width: 100%;
         height: 100%;
-        object-fit: cover;
         position: absolute;
+
+        /* ESTILIZAÇÃO DE ELEMENTOS */
+        object-fit: cover;
         inset: 0;
     }
 }
 
 .carta_personagem:hover {
+    /* ESTILIZAÇÃO DE ELEMENTOS */
     transform: rotateY(10deg);
 }
 
@@ -208,5 +249,8 @@ body {
 }*/
 
 .section-3rd {
+    /* MEDIDAS DE TELA E ESPAÇAMENTO DE ELEMENTOS */
+    /* ESTILIZAÇÃO DE ELEMENTOS */
+    /* IMPORTS OU INCLUSÕES */
     border: solid blue;
 }
