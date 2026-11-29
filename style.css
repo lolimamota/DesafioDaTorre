@@ -97,6 +97,8 @@ body {
         font-family: var(--inter);
         font-size: clamp(1rem, 5vw, 2rem);
         animation: entrada_txt 2s ease-out;
+        animation-fill-mode: backwards;
+        animation-delay: 2s;
 
         /* IMPORTS OU INCLUSÕES */
         @media screen and (min-width: 320px) and (max-width: 768px) {
