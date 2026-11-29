@@ -52,8 +52,9 @@ body {
         font-family: var(--cinzel);
         font-size: clamp(2rem, 5vw, 4rem);
         width: 60%;
+        animation: entrada_h1 1s ease-out;
 
-        @media screen and (min-width: 320px) and (max-width: 768px){
+        @media screen and (min-width: 320px) and (max-width: 768px) {
             width: 100%;
         }
     }
@@ -68,7 +69,7 @@ body {
         border-radius: 1rem;
         margin-top: 15vh;
 
-        @media screen and (min-width: 320px) and (max-width: 768px){
+        @media screen and (min-width: 320px) and (max-width: 768px) {
             width: 100%;
         }
     }
@@ -80,6 +81,20 @@ body {
         font-weight: 100;
     }
 }
+
+@keyframes entrada_h1 {
+            0% {
+                /* início */
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            100% {
+                /* final */
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
 
 .divisor {
     background-color: var(--ironclad);
