@@ -76,7 +76,7 @@ body {
         text-shadow: .5rem .2rem .2rem var(--elementos-secundarios);
         font-family: var(--cinzel);
         font-size: clamp(2rem, 5vw, 4rem);
-        animation: entrada_txt 1s ease-out;
+        animation: entrada_txt 2s ease-out;
 
         /* IMPORTS OU INCLUSÕES */
         @media screen and (min-width: 320px) and (max-width: 768px) {
@@ -96,7 +96,7 @@ body {
         text-align: justify;
         font-family: var(--inter);
         font-size: clamp(1rem, 5vw, 2rem);
-        animation: entrada_txt 1s ease-out;
+        animation: entrada_txt 2s ease-out;
 
         /* IMPORTS OU INCLUSÕES */
         @media screen and (min-width: 320px) and (max-width: 768px) {
