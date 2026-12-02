@@ -42,11 +42,16 @@
                 ESCOLHA SEU PERSONAGEM
             </h2>
             <div class="container_cartas">
-            <button type="button" class="carta_personagem" data-personagem="ironclad" aria-pressed="false">
-                <span class="area_imagem">
+            <article class="carta_personagem" data-personagem="ironclad" aria-pressed="false">
+                <button type="button">
+                    <span class="area_imagem">
                     <img src="./assets/ironclad.png" alt="Personagem Ironclad" class="imagem_carta">
-                </span>
-                <span class="painel_atributos">
+                    </span>
+                    <span class="nome_personagem">
+                    Ironclad
+                    </span>
+                </button>
+                <div class="painel_atributos">
                     <span class="atributo">
                         Força: 100
                     </span>
@@ -59,12 +64,9 @@
                     <span class="atributo">
                         Especialidade: Combate
                     </span>
-                </span>
-                <span class="nome_personagem">
-                    Ironclad
-                </span>
-            </button>
-            <button type="button" class="carta_personagem" data-personagem="silent" aria-pressed="false">
+                </div>
+            </article>
+            <article class="carta_personagem" data-personagem="silent" aria-pressed="false">
                 <span class="area_imagem">
                     <img src="./assets/silent.png" alt="Personagem Silent" class="imagem_carta">
                 </span>
@@ -85,8 +87,9 @@
                 <span class="nome_personagem">
                     Silent
                 </span>
-            </button>
+            </article>
             </div>
+            <button>Confirmar Campeão?</button>
         </section>
         <hr class="divisor">
         <section class="section-3rd">
