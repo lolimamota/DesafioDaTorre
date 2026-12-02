@@ -160,9 +160,9 @@ body {
 
 .container_cartas {
     /* MEDIDAS DE TELA E ESPAÇAMENTO DE ELEMENTOS */
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-evenly;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+    justify-items: center;
     align-items: center;
     padding: 1rem;
     gap: clamp(1rem, 5vw, 2rem);
@@ -172,8 +172,9 @@ body {
 
     .carta_personagem {
         /* MEDIDAS DE TELA E ESPAÇAMENTO DE ELEMENTOS */
-        width: 25vw;
-        height: 75vh;
+        width: 100%;
+        aspect-ratio: 3/4;
+        max-width: 30rem;
         padding: 0;
         position: relative;
 
