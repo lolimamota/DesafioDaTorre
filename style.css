@@ -158,6 +158,22 @@ body {
     }
 }
 
+.btn_cartas{
+    /* MEDIDAS DE TELA E ESPAÇAMENTO DE ELEMENTOS */
+    width: 100%;
+    text-align: center;
+
+    /* ESTILIZAÇÃO DE ELEMENTOS */
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 1rem;
+    font-family: var(--inter);
+    font-size: clamp(1rem, 5vw, 2rem);
+
+    /* IMPORTS OU INCLUSÕES */
+}
+
 .container_cartas {
     /* MEDIDAS DE TELA E ESPAÇAMENTO DE ELEMENTOS */
     display: grid;
@@ -202,6 +218,7 @@ body {
             /* ESTILIZAÇÃO DE ELEMENTOS */
             background-color: var(--superficies);
             border-radius: .6rem;
+            font-family: var(--cinzel);
             font-size: clamp(1rem, 5vw, 2rem);
             isolation: isolate;
         }
